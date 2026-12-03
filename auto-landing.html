@@ -1,0 +1,405 @@
+<h1>New</h1>
+
+
+
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>אוטו פריים | הרכב הבא שלך</title>
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #182536;
+            background: #f5f7fa;
+            line-height: 1.65
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        header {
+            background: #101e30;
+            color: white
+        }
+
+        nav {
+            max-width: 1160px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 18px 24px;
+            gap: 20px
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: 800;
+            letter-spacing: 1px
+        }
+
+        .logo span {
+            color: #69d8cc
+        }
+
+        .links {
+            display: flex;
+            gap: 24px;
+            font-size: 14px
+        }
+
+        .btn,
+        button {
+            display: inline-block;
+            background: #69d8cc;
+            color: #102a33;
+            padding: 13px 25px;
+            border: 0;
+            border-radius: 7px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer
+        }
+
+        .btn:hover,
+        button:hover {
+            background: #95e8df
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        select:focus-visible {
+            outline: 3px solid #0c8c83;
+            outline-offset: 4px
+        }
+
+        .hero {
+            background: linear-gradient(90deg, rgba(11, 23, 38, .12), #101e30 80%), url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85') center left/cover;
+            color: white;
+            min-height: 490px;
+            display: flex;
+            align-items: center
+        }
+
+        .hero-inner {
+            width: 1160px;
+            margin: auto;
+            padding: 70px 24px
+        }
+
+        .eyebrow {
+            color: #69d8cc;
+            font-weight: bold;
+            letter-spacing: 1px
+        }
+
+        h1 {
+            font-size: clamp(40px, 6vw, 72px);
+            line-height: 1.08;
+            margin: 18px 0
+        }
+
+        h2 {
+            font-size: 32px;
+            line-height: 1.3;
+            margin: 0 0 12px
+        }
+
+        p {
+            margin: 0 0 20px
+        }
+
+        .hero p {
+            max-width: 450px;
+            color: #e1e8ef;
+            font-size: 19px
+        }
+
+        .wrap {
+            max-width: 1160px;
+            margin: auto;
+            padding: 65px 24px
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 30px
+        }
+
+        .intro p {
+            color: #526175
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px
+        }
+
+        .tile {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 22px #14283d0d
+        }
+
+        .tile img {
+            display: block;
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background: #dce3e9
+        }
+
+        .tile-content {
+            padding: 22px
+        }
+
+        .tile h3 {
+            margin: 0 0 8px;
+            font-size: 22px
+        }
+
+        .tile p {
+            color: #526175
+        }
+
+        .more {
+            color: #08766e;
+            font-weight: bold
+        }
+
+        .benefits {
+            background: white
+        }
+
+        .benefit {
+            text-align: center;
+            padding: 20px
+        }
+
+        .symbol {
+            display: inline-grid;
+            place-items: center;
+            width: 52px;
+            height: 52px;
+            background: #e0f7f4;
+            border-radius: 50%;
+            color: #08766e;
+            font-size: 25px;
+            font-weight: bold
+        }
+
+        .contact {
+            background: #101e30;
+            color: white
+        }
+
+        .contact .wrap {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center
+        }
+
+        .contact p {
+            color: #cdd8e5
+        }
+
+        form {
+            background: white;
+            color: #182536;
+            padding: 26px;
+            border-radius: 12px;
+            display: grid;
+            gap: 12px
+        }
+
+        label {
+            font-weight: bold;
+            font-size: 14px
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #aeb9c6;
+            border-radius: 6px;
+            font: inherit;
+            background: white;
+            color: #182536
+        }
+
+        form button {
+            width: 100%
+        }
+
+        .note {
+            font-size: 12px;
+            color: #526175 !important;
+            margin: 0
+        }
+
+        footer {
+            background: #0b1523;
+            color: #cdd8e5;
+            text-align: center;
+            padding: 22px;
+            font-size: 13px
+        }
+
+        @media(max-width:720px) {
+            .links {
+                display: none
+            }
+
+            nav {
+                padding: 14px 18px
+            }
+
+            .hero {
+                min-height: 450px;
+                background-position: 35% center;
+                background-image: linear-gradient(90deg, #101e3070, #101e30ed), url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=80')
+            }
+
+            .grid,
+            .contact .wrap {
+                grid-template-columns: 1fr
+            }
+
+            .wrap {
+                padding: 42px 20px
+            }
+
+            .hero-inner {
+                padding: 45px 20px
+            }
+
+            .contact .wrap {
+                gap: 20px
+            }
+
+            .tile img {
+                height: 220px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav><a class="logo" href="#">AUTO<span>PRIME</span></a>
+            <div class="links"><a href="#cars">הרכבים שלנו</a><a href="#about">למה אנחנו</a><a href="#contact">צור
+                    קשר</a></div><a class="btn" href="#contact">לתיאום פגישה</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-inner">
+                <div class="eyebrow">אוטו פריים | סוכנות רכב</div>
+                <h1>הדרך לרכב הבא<br>שלך מתחילה כאן.</h1>
+                <p>מבחר רכבים, ליווי אישי ופתרונות שמתאימים לצרכים ולתקציב שלך. כל מה שצריך כדי לצאת לדרך חדשה.</p><a
+                    class="btn" href="#cars">גלו את מבחר הרכבים ←</a>
+            </div>
+        </section>
+        <section class="wrap" id="cars">
+            <div class="intro">
+                <h2>לכל דרך יש את הרכב שלה</h2>
+                <p>איזה רכב מתאים לאורח החיים שלכם?</p>
+            </div>
+            <div class="grid">
+                <article class="tile"><img
+                        src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80"
+                        alt="רכב פרטי" loading="lazy">
+                    <div class="tile-content">
+                        <h3>רכבים משפחתיים</h3>
+                        <p>נוחות, מרחב ושימושיות ליום-יום.</p><a class="more" href="#contact" data-car="משפחתי">לפרטים
+                            נוספים ←</a>
+                    </div>
+                </article>
+                <article class="tile"><img
+                        src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80"
+                        alt="רכב פנאי" loading="lazy">
+                    <div class="tile-content">
+                        <h3>רכבי SUV ופנאי</h3>
+                        <p>לנסיעות בעיר ולחוויות מחוץ לה.</p><a class="more" href="#contact" data-car="SUV">לפרטים
+                            נוספים ←</a>
+                    </div>
+                </article>
+                <article class="tile"><img
+                        src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=800&q=80"
+                        alt="רכב חשמלי" loading="lazy">
+                    <div class="tile-content">
+                        <h3>רכבים חשמליים והיברידיים</h3>
+                        <p>טכנולוגיה מתקדמת וחשיבה על המחר.</p><a class="more" href="#contact"
+                            data-car="חשמלי או היברידי">לפרטים נוספים ←</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="benefits" id="about">
+            <div class="wrap">
+                <div class="intro">
+                    <h2>קונים רכב בראש שקט</h2>
+                </div>
+                <div class="grid">
+                    <div class="benefit"><span class="symbol">✓</span>
+                        <h3>שקיפות לאורך הדרך</h3>
+                        <p>מידע ברור כדי לקבל החלטה מושכלת.</p>
+                    </div>
+                    <div class="benefit"><span class="symbol">₪</span>
+                        <h3>אפשרויות מימון</h3>
+                        <p>בחינת פתרונות בהתאם לתקציב שלכם.</p>
+                    </div>
+                    <div class="benefit"><span class="symbol">↔</span>
+                        <h3>טרייד אין</h3>
+                        <p>אפשרות להחליף את הרכב הקיים ברכב הבא.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contact" id="contact">
+            <div class="wrap">
+                <div>
+                    <div class="eyebrow">מתחילים כאן</div>
+                    <h2>בואו נמצא את הרכב שמתאים לכם</h2>
+                    <p>השאירו פרטים לתיאום שיחת ייעוץ או פגישה בסוכנות.</p>
+                </div>
+                <form id="lead"><label for="name">שם מלא</label><input id="name" autocomplete="name" required
+                        placeholder="השם שלכם"><label for="phone">טלפון</label><input id="phone" type="tel"
+                        autocomplete="tel" required pattern="[0-9+() -]{9,16}" placeholder="050-0000000"
+                        dir="ltr"><label for="type">סוג הרכב שמעניין אתכם</label><select id="type">
+                        <option>עדיין לא החלטתי</option>
+                        <option>משפחתי</option>
+                        <option>SUV</option>
+                        <option>חשמלי או היברידי</option>
+                    </select><button type="submit">אני רוצה לשמוע עוד</button>
+                    <p class="note">טופס הדגמה – הפרטים אינם נשלחים לסוכנות.</p>
+                    <div id="status" role="status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>© 2026 AUTO PRIME | עמוד נחיתה לדוגמה</footer>
+    <script>document.querySelectorAll('[data-car]').forEach(a => a.addEventListener('click', () => document.getElementById('type').value = a.dataset.car)); document.getElementById('lead').addEventListener('submit', e => {e.preventDefault(); document.getElementById('status').textContent = 'הטופס מולא בהצלחה. זוהי הדגמה בלבד, הפרטים לא נשלחו.';});</script>
+</body>
+
+</html>
